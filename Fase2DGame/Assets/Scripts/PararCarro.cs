@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class PararCarro : MonoBehaviour
@@ -17,10 +18,12 @@ public class PararCarro : MonoBehaviour
 
     void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.gameObject.CompareTag("Chao"))
-        {
-            carro.capotado = true;
-        }
+      
+            if (collision.gameObject.CompareTag("Chao"))
+            {
+                carro.capotado = true;
+            }
+    
     }
 
     void OnCollisionExit2D(Collision2D collision)
